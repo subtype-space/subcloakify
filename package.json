@@ -28,9 +28,8 @@
         "class-variance-authority": "^0.7.1",
         "clsx": "^2.1.1",
         "input-otp": "^1.4.2",
-        "keycloakify": "^11.15.9",
+        "keycloakify": "^11.16.7",
         "lucide-react": "^0.512.0",
-        "postcss": "^8.5.5",
         "react": "^18.2.0",
         "react-dom": "^18.2.0",
         "tailwind-merge": "^3.3.0",
@@ -39,7 +38,6 @@
     "devDependencies": {
         "@chromatic-com/storybook": "^3.2.3",
         "@eslint/js": "^9.15.0",
-        "@storybook/addon-postcss": "^2.0.0",
         "@storybook/react": "^8.6.14",
         "@storybook/react-vite": "^8.6.14",
         "@types/node": "^22.15.29",
@@ -48,7 +46,6 @@
         "@typescript-eslint/eslint-plugin": "^8.15.0",
         "@typescript-eslint/parser": "^8.15.0",
         "@vitejs/plugin-react": "^4.2.1",
-        "autoprefixer": "^10.4.21",
         "eslint": "^9.15.0",
         "eslint-config-prettier": "^9.1.0",
         "eslint-plugin-react": "^7.37.2",
@@ -62,7 +59,7 @@
         "tw-animate-css": "^1.3.3",
         "typescript": "^5.4.5",
         "typescript-eslint": "^8.15.0",
-        "vite": "^5.4.19"
+        "vite": "^6.4.6"
     },
     "engines": {
         "node": "^18.0.0 || >=20.0.0"
